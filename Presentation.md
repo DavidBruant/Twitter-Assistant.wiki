@@ -1,4 +1,8 @@
+
+
 Twitter Assistant is a Firefox addon that improves the Twitter web user experience.
+
+## History
 
 The idea started in @DavidBruant's head around **May 2013**. The original motivation was trying to help the Twitter user make an easier decision when wondering "do I want to follow this person?". Indeed, after a while, the decision to follow one more person can lead to more timeline noise than signal.
 
@@ -19,10 +23,16 @@ The addon remained more or less of an idea until **March-May 2014** when it beca
 **Early 2016**, change of architecture; the addon will be easy to use (at the cost of @DavidBruant having to pay for a server and performance being slightly worse). Expect a 2.0 very soon.
 
 
+## Why an addon
+
+Services that analyze a Twitter profile are legion on the web. However for the daily usage, having to go to a different website every time you want to know about a user is annoying. It'd be better if the metrics about the user was embedded through their natural use of Twitter. An browser addon is the way to achieve that. Note that it'll be between hard and impossible to do the same on a native mobile app.
+
+Twitter Assistant starts as a Firefox addon, but nothing prevents it from being adapted to a Chrome addon. The goal for now (March 2016) is to make an amazing experience on Firefox and later port to Chrome.
+
+
+
 ### Follow-ups
 
-* Why an addon?
-    * (Because UX)
 * Getting Twitter data from an addon 
     * (scrap => illegal)
     * (from addon which speaks directly to Twitter API)
